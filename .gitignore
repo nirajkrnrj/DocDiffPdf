@@ -1,0 +1,36 @@
+# Never publish secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+license.config
+*.license
+license_private*
+license_generator*
+
+# Customer / confidential documents
+customer-data/
+private-data/
+confidential/
+
+# Local working files
+_to_delete/
+*.log
+*.tmp
+*.bak
+temp/
+tmp/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+
+# Built programs go to GitHub Releases, not into the repository
+*.exe
+*.zip
+dist/
+build/
