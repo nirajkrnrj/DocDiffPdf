@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please report security issues privately to **nk78010@gmail.com** — not through
+Please report security issues privately to **support@docdiff.in** — not through
 public GitHub issues.
 
 Include, if you can:
