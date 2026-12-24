@@ -130,7 +130,7 @@ Details for IT and procurement: **[enterprise guide](docs/enterprise.md)** ·
 ## 🧪 Try it free for 7 days
 
 1. **Download** the latest version from **[Releases](../../releases/latest)**.
-2. **Get a trial key**: email **YOUR_EMAIL@example.com** with your name and company (or use
+2. **Get a trial key**: email **support@docdiff.in** with your name and company (or use
    *License… → Start a trial…* in the app). You'll receive a key valid for 7 days — no payment
    details needed.
 3. **Paste the key** into *License…* in the app and compare your own documents.
@@ -201,7 +201,7 @@ More answers: **[docs/faq.md](docs/faq.md)**
 
 ## 📬 Contact
 
-Trials, quotes, enterprise roll-outs and integrations: **YOUR_EMAIL@example.com**
+Trials, quotes, enterprise roll-outs and integrations: **support@docdiff.in**
 
 Security reports: see [SECURITY.md](SECURITY.md).
 
